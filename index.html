@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Teczo Softwares landing page. An internship practice project.">
+  <title>Teczo Softwares | Software, Web and Mobile Apps</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Teczo <span>Softwares</span></a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- hero -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div>
+          <h1>Software built around the way you work.</h1>
+          <p>Teczo Softwares designs and develops websites, mobile apps and business software.</p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Tell us about your project</a>
+            <a href="#services" class="text-link">See what we do</a>
+          </div>
+        </div>
+
+        <aside class="process">
+          <h2>How a project runs</h2>
+          <ol>
+            <li><strong>Talk.</strong> What you need and who will use it.</li>
+            <li><strong>Sketch.</strong> Screen layouts you can comment on.</li>
+            <li><strong>Build.</strong> A working version you can try.</li>
+            <li><strong>Launch.</strong> Release it and show you around.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- about -->
+    <section class="section" id="about">
+      <div class="container about-inner">
+        <article class="about-text">
+          <h2>About Teczo Softwares</h2>
+          <p>We are a software company that turns ideas and everyday business problems into working digital products.</p>
+          <p>We focus on clear design, clean code and software that is easy to use.</p>
+        </article>
+
+        <ul class="highlights">
+          <li><strong>Plain language</strong><span>Clear updates without heavy jargon</span></li>
+          <li><strong>Phone first</strong><span>Designed to work well on small screens</span></li>
+          <li><strong>Built to last</strong><span>Code that is easy to maintain</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- services -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <h2 class="section-title">What we do</h2>
+        <p class="section-subtitle">Pick one, or combine a few.</p>
+
+        <div class="services-grid">
+          <article class="card">
+            <h3>Web Development</h3>
+            <p>Fast, responsive websites and web applications.</p>
+            <button type="button" class="card-link" data-service="web">Ask about this &rarr;</button>
+          </article>
+          <article class="card">
+            <h3>Mobile Apps</h3>
+            <p>Easy to use apps for Android and iOS.</p>
+            <button type="button" class="card-link" data-service="mobile">Ask about this &rarr;</button>
+          </article>
+          <article class="card">
+            <h3>UI/UX Design</h3>
+            <p>Friendly screens that help people find things quickly.</p>
+            <button type="button" class="card-link" data-service="design">Ask about this &rarr;</button>
+          </article>
+          <article class="card">
+            <h3>Custom Software</h3>
+            <p>Tools made to fit how your business works.</p>
+            <button type="button" class="card-link" data-service="software">Ask about this &rarr;</button>
+          </article>
+          <article class="card">
+            <h3>Software Testing</h3>
+            <p>Checks that catch problems before your users do.</p>
+            <button type="button" class="card-link" data-service="testing">Ask about this &rarr;</button>
+          </article>
+          <article class="card">
+            <h3>Maintenance</h3>
+            <p>Regular updates and fixes after launch.</p>
+            <button type="button" class="card-link" data-service="maintenance">Ask about this &rarr;</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact form -->
+    <section class="section" id="contact">
+      <div class="container contact-inner">
+        <h2 class="section-title">Get in touch</h2>
+        <p class="section-subtitle">A few lines about your idea is enough to start.</p>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required aria-describedby="nameError">
+            <small class="error" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="emailError">
+            <small class="error" id="emailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service</label>
+            <select id="service" name="service" required aria-describedby="serviceError">
+              <option value="">Select a service</option>
+              <option value="web">Web Development</option>
+              <option value="mobile">Mobile Apps</option>
+              <option value="design">UI/UX Design</option>
+              <option value="software">Custom Software</option>
+              <option value="testing">Software Testing</option>
+              <option value="maintenance">Maintenance</option>
+            </select>
+            <small class="error" id="serviceError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" maxlength="500" placeholder="How can we help?" required aria-describedby="messageError"></textarea>
+            <small class="counter" id="counter">0 / 500</small>
+            <small class="error" id="messageError"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <h3>Teczo Softwares</h3>
+        <p>Websites, apps and business software.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h4>Quick Links</h4>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div>
+        <h4>Get in Touch</h4>
+        <p>Send us a message using the <a href="#contact">contact form</a>.</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; <span id="year"></span> Teczo Softwares. Internship practice project, not the official website.</p>
+  </footer>
+
+  <button type="button" class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
